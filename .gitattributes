@@ -1,0 +1,7 @@
+*.sc binary
+*.3mf binary
+*.zip binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.step -text

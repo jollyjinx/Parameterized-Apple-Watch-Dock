@@ -1,10 +1,10 @@
-# Apple Watch Plug Mount
+# Parameterized Apple Watch Dock
+
+<p align="center">
+  <img src="Publishing/Cover-3x4.png" width="420" alt="Parameterized Apple Watch Dock with the charging puck on top and the cable wrapped around an EU power adapter">
+</p>
 
 This one-piece dock clips onto an EU power adapter. The Apple Watch charging puck sits on top, and the spare cable wraps around the sleeve. Two rounded hooks hold the adapter in place.
-
-| Watch on the dock | Cable routing and snap hooks |
-| --- | --- |
-| ![Apple Watch charging on the printed dock at a wall outlet](Publishing/Photos/charging.jpg) | ![Printed dock with the puck seated and the cable wound around the adapter](Publishing/Photos/adapter.jpg) |
 
 ## Choose a file
 
@@ -43,6 +43,12 @@ The saved Bambu Lab H3C profile uses Generic PLA, a 0.4 mm nozzle, 0.20 mm layer
 4. Plug the cable into the adapter through the window. Check that the cable is free of pinches and the adapter stays seated.
 
 To remove the puck, unplug the adapter and push the puck out through the 20 mm opening underneath.
+
+## Printed dock
+
+| Watch on the dock | Cable routing and snap hooks |
+| --- | --- |
+| ![Apple Watch charging on the printed dock at a wall outlet](Publishing/Photos/charging.jpg) | ![Printed dock with the puck seated and the cable wound around the adapter](Publishing/Photos/adapter.jpg) |
 
 | [USB connection](Publishing/Photos/connector.jpg) | [Dock at the outlet](Publishing/Photos/wall.jpg) |
 | --- | --- |

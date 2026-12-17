@@ -1,5 +1,5 @@
 ---
-title: Apple Watch plug mount
+title: Parameterized Apple Watch Dock
 scope: project
 ---
 The Snap Hooks .sc is the editable SolidCraft source. Leave the SolidCraft lock file alone. The STEP and Bambu Studio 3MF exports live in Publishing/. Keep Watch-Dock-CAD-only.zip in sync with the root .sc and the STEP export. Check the saved 3MF profile against README.md and Publishing/Listing.html after exporting.

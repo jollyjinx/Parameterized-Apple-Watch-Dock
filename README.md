@@ -57,3 +57,7 @@ To remove the puck, unplug the adapter and push the puck out through the 20 mm o
 ## Model previews
 
 See the [snap hooks](Publishing/Hooks-4x3.png), [connector opening](Publishing/Connector-4x3.png) and [six-second turntable](Publishing/Turntable.mp4) in the CAD renders. The photos above show the printed dock. The [landscape](Publishing/Cover-4x3.png) and [portrait](Publishing/Cover-3x4.png) listing covers are AI edits of the adapter photo.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
